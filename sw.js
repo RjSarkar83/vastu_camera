@@ -1,8 +1,7 @@
-/* Vastu Site Camera — network-first service worker (v9).
-   Always try the network first so updates on GitHub Pages appear immediately.
-   Offline fallback uses a small cached app shell. */
-const CACHE = 'vastu-camera-v9';
-const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './logo-primary.png', './logo-primary-white.png', './logo-mark.png'];
+/* ArtVision Cams — network-first service worker (v10).
+   Network first so GitHub Pages updates appear immediately; small offline shell as fallback. */
+const CACHE = 'artvision-cams-v16';
+const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(
