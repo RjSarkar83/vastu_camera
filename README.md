@@ -1,4 +1,22 @@
-# ArtVision Cams — v16 (Minimal details)
+# ArtVision Cams — v17 (Ultra-minimal welcome)
+
+v17 = v16 ka sab kuch + welcome screen se **saara bhaari text hata diya** (user request). Ab welcome par sirf: logo → "कैमरा चुनें" → 2 camera cards → (recce: site form) → Start. Neeche v16 ka changelog bhi hai.
+
+## 🆕 v17 me kya hata
+
+| Hataya | Kahan tha |
+|---|---|
+| `ArtVision · भारत के लिए बनाया गया • पारदर्शी और सरल` (made-in line) | logo ke neeche |
+| `🧭 दिशा-कैमरा · 🎨 रेसी-कैमरा — जो चाहिए वो चुनें` (tagline) | camera cards ke upar |
+| `🎨 नई रेसी — 4 चीज़ें भरें …` (recce hint card) | recce mode welcome |
+| `🏷️ साइट और साइज़` + `✍️ एक बार भरें → 📸 ढेरों फ़ोटो` (form heading + subtitle) | recce form card — heading rakhi, subtitle hataya |
+| `ये ऐप भरोसेमंद क्यों है?` (trust details, 7 lines) | Start button ke neeche |
+
+Unka CSS + i18n dict entries bhi saaf. **Zero functional change** — koi feature/workflow nahi hata.
+
+---
+
+# v16 (Minimal details)
 
 यह **v16** है। v15 के सारे features वही हैं — बस पूरे ऐप का text छोटा, साफ़ और **emoji/icon-first** कर दिया गया (welcome cards, 3-step lists, settings hints, help modal, mark modal, pause overlay)। लंबे वाक्य हटे, काम emoji बताते हैं:
 🧭 दिशा · 📐 डिग्री · 📍 GPS · 🏷️ साइट · 🎨 रेसी · ✏️ मार्किंग · 📏 साइज़ · 🧱 मटेरियल · 🏙️ टाउन · 📁 folder · ⚑ समस्या · ⚡ तेज़ शॉट · 📦 ZIP · 🔋 पावर-सेव · 💤 idle
