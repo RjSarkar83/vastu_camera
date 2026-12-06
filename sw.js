@@ -1,6 +1,6 @@
 /* ArtVision Cams — network-first service worker (v10).
    Network first so GitHub Pages updates appear immediately; small offline shell as fallback. */
-const CACHE = 'artvision-cams-v17';
+const CACHE = 'artvision-cams-v27';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
